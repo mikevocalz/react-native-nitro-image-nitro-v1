@@ -25,6 +25,7 @@
     "app.plugin.js",
     "nitro.json",
     "*.podspec",
+    "nitro_v1_cocoapods.rb",
     "Package.swift",
     "README.md"
   ],
@@ -66,9 +67,9 @@
       "react-native-nitro-modules"
     ]
   },
-  "gitHead": "7f125f33febfa56ea895b63027bd44003a987eee",
+  "gitHead": "ab37a63412322fa4700c6471a0983c5b136a3417",
   "nitroV1": {
-    "sourceCommit": "7f125f33febfa56ea895b63027bd44003a987eee",
+    "sourceCommit": "ab37a63412322fa4700c6471a0983c5b136a3417",
     "nitroVersion": "1.0.0-alpha.nightly.138.g43e09c161101"
   }
 }
