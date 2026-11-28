@@ -139,3 +139,11 @@ jobs:
           HARNESS_IOS_VERSION: ${{ env.IOS_VERSION }}
         run: |
           bun run test:harness --harnessRunner ios
+
+      - name: Upload image snapshot diffs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: harness-ios-snapshot-diffs
+          path: example/__tests__/__image_snapshots__/ios/__diff_output__
+          if-no-files-found: ignore
