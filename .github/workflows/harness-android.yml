@@ -90,6 +90,10 @@ jobs:
       - name: Install npm dependencies
         run: bun install
 
+      # package.json points main/react-native at lib/, which is built, not committed.
+      - name: Build react-native-nitro-image (lib)
+        run: bun run build
+
       - name: Setup JDK 17
         uses: actions/setup-java@v4
         with:
