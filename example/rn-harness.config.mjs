@@ -19,7 +19,10 @@ const config = {
     }),
     applePlatform({
       name: 'ios',
-      device: appleSimulator('iPhone 17 Pro', '26.2'),
+      device: appleSimulator(
+        process.env.HARNESS_IOS_DEVICE ?? 'iPhone 18 Pro',
+        process.env.HARNESS_IOS_VERSION ?? '27.0',
+      ),
       bundleId: 'com.mrousavy.nitro.image',
     }),
   ],
