@@ -14,12 +14,12 @@
     "test:harness": "react-native-harness"
   },
   "dependencies": {
-    "nitro-core": "1.0.0-alpha.nightly.138.g43e09c161101",
+    "nitro-core": "1.0.0-nightly.145.g8bde43445887",
     "react": "19.3.0",
     "react-native": "0.88.1",
     "react-native-harness": "1.7.0",
     "react-native-nitro-image": "workspace:*",
-    "react-native-nitro-modules": "1.0.0-alpha.nightly.138.g43e09c161101"
+    "react-native-nitro-modules": "1.0.0-nightly.145.g8bde43445887"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",
@@ -35,7 +35,7 @@
     "@react-native/metro-config": "0.88.1",
     "@react-native/typescript-config": "0.88.1",
     "@types/react": "^19.2.15",
-    "nitrogen": "1.0.0-alpha.nightly.138.g43e09c161101",
+    "nitrogen": "1.0.0-nightly.145.g8bde43445887",
     "typescript": "6.0.3"
   },
   "engines": {
